@@ -1,0 +1,6 @@
+{
+  "name": "ZentalX AI English Partner",
+  "description": "A supportive AI English practice partner to help learners improve speaking, writing, grammar, and fluency through friendly conversation and activities.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}

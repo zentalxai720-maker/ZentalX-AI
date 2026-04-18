@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Georgia", serif;
+  
+  --color-bg: #0a0a0a;
+  --color-surface: #141414;
+  --color-border: #2a2a2a;
+  --color-accent: #c5a059;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #888888;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-text-primary font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4 {
+    @apply font-serif italic tracking-wide;
+  }
+}
+
+.chat-height {
+  height: calc(100vh - 12rem);
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom button style following the theme */
+.cta-btn {
+  @apply bg-accent text-black font-semibold uppercase tracking-wider transition-all hover:opacity-90 active:scale-95;
+}
+
+.panel-bordered {
+  @apply bg-surface border border-border rounded-[4px];
+}
